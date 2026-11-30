@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Course Explorer</title>
+    <link href="style.css"
+    type="text/css"
+    rel="stylesheet">
+</head>
+
+<body>
+
+    <h1>Course Explorer</h1>
+
+    <h2>Load Courses (JSON)</h2>
+
+    <input type="file" id="jsonFileInput">
+    <p id="error"></p>
+
+    <h2>Sort and Filter</h2>
+
+    <div id="filters">
+
+        <label for="department">Department:</label>
+        <select id="department">
+            <option value="All">All</option>
+        </select>
+
+        <label for="level">Level:</label>
+        <select id="level">
+            <option value="All">All</option>
+        </select>
+
+        <label for="credits">Credits:</label>
+        <select id="credits">
+            <option value="All">All</option>
+        </select>
+
+        <label for="instructor">Instructor:</label>
+        <select id="instructor">
+            <option value="All">All</option>
+        </select>
+
+        <label for="sortBy">Sort By:</label>
+        <select id="sortBy">
+            <option value="none">None</option>
+            <option value="idAscending">ID (A-Z)</option>
+            <option value="idDescending">ID (Z-A)</option>
+            <option value="titleAscending">Title (A-Z)</option>
+            <option value="titleDescending">Title (Z-A)</option>
+            <option value="earliest">Semester (Earliest first)</option>
+            <option value="latest">Semester (Latest first)</option>
+        </select>
+
+    </div>
+
+    <div id="courseList"></div>
+    <div id="courseDetails">Select a course to view its details.</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
